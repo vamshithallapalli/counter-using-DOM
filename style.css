@@ -1,0 +1,28 @@
+body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding-top: 50px;
+      background-color: black;
+      color: white;
+    }
+
+#countDisplay {
+      font-size: 2em;
+      margin: 20px;
+    }
+
+    #error {
+      color: red;
+      height: 20px;
+    }
+
+    button {
+      padding: 10px 20px;
+      margin: 10px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    #clearBtn {
+      display: inline-block;
+    }
